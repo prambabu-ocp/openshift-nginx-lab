@@ -6,7 +6,7 @@ metadata:
   name: storage-demo
 
 spec:
-  replicas: 5
+  replicas: 500
 
   strategy:
     type: Recreate
